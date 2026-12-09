@@ -11,16 +11,16 @@
     "check": "svelte-check --tsconfig ./tsconfig.json"
   },
   "dependencies": {
-    "@lucide/svelte": "^1.68.0",
+    "@lucide/svelte": "^1.88.0",
     "@wailsio/runtime": "^3.1.0"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.0.0",
-    "@tsconfig/svelte": "^5.0.8",
-    "svelte": "^5.46.4",
-    "svelte-check": "^4.4.8",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tsconfig/svelte": "^5.0.9",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
     "tslib": "^2.6.2",
     "typescript": "^5.2.2",
-    "vite": "^8.0.5"
+    "vite": "^8.4.1"
   }
 }
